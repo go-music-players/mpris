@@ -1,4 +1,4 @@
-# go-music/mpris
+# go-music-players/mpris
 
 Universal MPRIS (Media Player Remote Interfacing Specification) D-Bus implementation for Go music players.
 
@@ -18,7 +18,7 @@ This library provides a simple, clean interface for adding MPRIS support to any 
 ## Installation
 
 ```bash
-go get github.com/go-music/mpris
+go get github.com/go-music-players/mpris
 ```
 
 ## Quick Start
@@ -27,7 +27,7 @@ go get github.com/go-music/mpris
 package main
 
 import (
-    "github.com/go-music/mpris"
+    "github.com/go-music-players/mpris"
 )
 
 // Your music player implementation
@@ -340,8 +340,8 @@ MIT License - See [LICENSE](LICENSE) for details.
 
 ## Related Projects
 
-- **[go-music/backend](https://github.com/go-music/backend)** - Universal backend interface
-- **[go-music/notifications](https://github.com/go-music/notifications)** - Desktop notifications
+- **[go-music-players/backend](https://github.com/go-music-players/backend)** - Universal backend interface
+- **[go-music-players/notifications](https://github.com/go-music-players/notifications)** - Desktop notifications
 
 ## Specifications
 
@@ -351,9 +351,9 @@ This library implements:
 
 ## Support
 
-- **Issues**: https://github.com/go-music/mpris/issues
-- **Discussions**: https://github.com/go-music/mpris/discussions
-- **Matrix**: #go-music:matrix.org
+- **Issues**: https://github.com/go-music-players/mpris/issues
+- **Discussions**: https://github.com/go-music-players/mpris/discussions
+- **Matrix**: #go-music-players:matrix.org
 
 ## Acknowledgments
 

@@ -1,4 +1,4 @@
-module github.com/go-music/mpris
+module github.com/go-music-players/mpris
 
 go 1.22
 
